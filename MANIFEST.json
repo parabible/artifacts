@@ -1,0 +1,79 @@
+{
+  "alignment_edges": 1008529,
+  "corpus_defaults": {
+    "nt": [
+      "bible.bsb",
+      "default"
+    ],
+    "ot": [
+      "bible.bsb",
+      "default"
+    ]
+  },
+  "document_chapters": 2444,
+  "editions": 6,
+  "family_edges": 11844,
+  "features": [
+    "part_of_speech",
+    "lexeme",
+    "lexeme_normalized",
+    "lexeme_base",
+    "number",
+    "gender",
+    "person",
+    "case_",
+    "gloss",
+    "tense",
+    "voice",
+    "mood",
+    "degree",
+    "dialect",
+    "clitic",
+    "louw_nida",
+    "verbal_form",
+    "stem",
+    "state",
+    "is_definite",
+    "pron_suffix_number",
+    "pron_suffix_gender",
+    "pron_suffix_person",
+    "has_pronominal_suffix",
+    "phrase_function",
+    "qere",
+    "consonantal_root",
+    "sdbh_domain",
+    "sdbh_subdomain",
+    "realized_lexeme",
+    "accent",
+    "accent_quality",
+    "attestation",
+    "syntax_head",
+    "syntax_relation",
+    "syntax_source",
+    "suffix",
+    "extra",
+    "g_prs_utf8"
+  ],
+  "lemmas": {
+    "entries": 16571,
+    "forms": 14458,
+    "languages": {
+      "eng": {
+        "forms": 14458,
+        "source": "WordNet 3.0"
+      }
+    }
+  },
+  "relation_edges": 5603,
+  "schema_version": 3,
+  "scope_counts": [
+    335726,
+    116731,
+    77939,
+    62301,
+    31183
+  ],
+  "slugs": 31513,
+  "text_units": 65533,
+  "tokens": 1291370
+}
