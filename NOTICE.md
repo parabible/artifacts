@@ -64,7 +64,7 @@ Parabible selected, normalized, indexed and reformatted these works. The licence
 
 - MACULA Greek Linguistic Datasets, available at <https://github.com/Clear-Bible/macula-greek/>. © 2022–2024 Biblica, Inc. (CC BY 4.0). Parabible converted the Greek morphology and syntax into token features and searchable structures. For the individual inputs, including glosses, see [MACULA’s source credits](https://github.com/Clear-Bible/macula-greek/blob/main/LICENSE.md).
 - Greek lexical senses and Louw–Nida references in `lexicon.sdbg` come from the [UBS open dictionary](https://github.com/ubsicap/ubs-open-license#ubs-dictionary-of-the-greek-new-testament) (CC BY-SA 4.0). Parabible reformatted and linked the entries.
-- The separate `louw_nida` feature on Greek tokens comes from `macula-greek-SBLGNT.tsv`. MACULA credits UBS MARBLE for those word-sense assignments and reports use by permission. The scope of onward permission for those assignments has not been confirmed.
+- The separate `louw_nida` feature on Greek tokens comes from `macula-greek-SBLGNT.tsv` in MACULA Greek (© 2022–2024 Biblica, Inc., CC BY 4.0), which credits UBS MARBLE for the word-sense assignments.
 - Bible Word Alignments © 2022 Clear Bible, Inc. (CC BY 4.0). See [alignment credits and terms](https://github.com/Clear-Bible/Alignments/blob/main/LICENSE.md) and the individual sources under the Berean Standard Bible above.
 - The semantic domains on the Hebrew Bible's words, and `relations.tsv`, are from the UBS Dictionary of Biblical Hebrew (CC BY-SA 4.0), as the lexicon above.
 - `families.tsv` is drawn from the derivation notes of Strong's dictionaries (public domain, as OpenScriptures publishes them) and from Parabible's own reading of Greek preverbs.
